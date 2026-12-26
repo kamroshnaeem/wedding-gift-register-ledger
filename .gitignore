@@ -1,0 +1,9 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local IDE / clasp metadata (uncomment if using clasp)
+# .clasp.json
